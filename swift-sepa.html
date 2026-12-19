@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SWIFT/SEPA — Ecosystem 123</title><link rel="stylesheet" href="style.css">
+<style>
+.code-box { background: rgba(0,0,0,0.5); border: 1px solid var(--neon-gold); border-radius: 8px; padding: 20px; font-family: 'Courier New', monospace; font-size: 12px; color: #e0e6ff; white-space: pre-wrap; overflow-x: auto; line-height: 1.6; }
+.code-box .tag { color: var(--neon-gold); font-weight: bold; } .code-box .value { color: var(--neon); } .code-box .comment { color: #5A649A; font-style: italic; }
+</style>
+</head>
+<body>
+    <div class="marquee-top"><div class="marquee-content"><span>SWIFT MT103</span><span>MT202 COV</span><span>ISO 20022</span><span>SEPA</span></div></div>
+    <header>
+        <div class="logo">🌐 ECOSYSTEM <span class="neon-text">123</span></div>
+        <nav><a href="index.html">Home</a><a href="swaps.html">Swaps</a><a href="rwa.html">RWA</a><a href="marketplace.html">Marketplace</a><a href="stocks.html">Stocks</a><a href="eco-exit.html">Eco Exit</a><a href="fintech.html">Fintech</a><a href="swift-sepa.html" class="active">SWIFT/SEPA</a><a href="ten.html">€TEN</a><a href="eurx.html">EURX</a><a href="weur.html">WEUR</a><a href="hundred.html">€100</a><a href="sixsixsix.html">€666</a></nav>
+        <button id="theme-toggle" class="theme-btn">🌙</button>
+    </header>
+    <main class="hero" style="padding: 40px 20px; max-width: 1000px; margin: 0 auto;">
+        <h1>🏦 <span class="gold-text">SWIFT / SEPA</span></h1>
+        <p class="subtitle">Full MT and MX message structures.</p>
+        <div class="card" style="text-align: left; margin-bottom: 24px;">
+            <h2 style="color:var(--neon-gold);">1. MT103 — Customer Transfer</h2>
+            <div class="code-box">
+<span class="tag">:20:</span><span class="value">REF-EURX-2026-001</span>
+<span class="tag">:32A:</span><span class="value">261213USD50000,00</span>
+<span class="tag">:50K:</span><span class="value">/123456789 JOHN DOE</span>
+<span class="tag">:57A:</span><span class="value">BARCGB22XXX</span>
+<span class="tag">:59:</span><span class="value">/987654321 ECOSYSTEM 123 TREASURY</span>
+<span class="tag">:70:</span><span class="value">PURCHASE OF EURX TOKENS</span>
+            </div>
+        </div>
+        <div class="card" style="text-align: left; margin-bottom: 24px;">
+            <h2 style="color:var(--neon-gold);">2. pacs.008 — SEPA Credit Transfer</h2>
+            <div class="code-box">
+&lt;<span class="tag">Document</span>&gt; &lt;<span class="tag">FIToFICstmrCdtTrf</span>&gt;
+  &lt;<span class="tag">CdtTrfTxInf</span>&gt;
+    &lt;<span class="tag">Dbtr</span>&gt;&lt;<span class="tag">Nm</span>&gt;<span class="value">JOHN DOE</span>&lt;/<span class="tag">Nm</span>&gt;&lt;/<span class="tag">Dbtr</span>&gt;
+    &lt;<span class="tag">Cdtr</span>&gt;&lt;<span class="tag">Nm</span>&gt;<span class="value">ECOSYSTEM 123 TREASURY</span>&lt;/<span class="tag">Nm</span>&gt;&lt;/<span class="tag">Cdtr</span>&gt;
+    &lt;<span class="tag">RmtInf</span>&gt;&lt;<span class="tag">Ustrd</span>&gt;<span class="value">PURCHASE OF EURX TOKENS</span>&lt;/<span class="tag">Ustrd</span>&gt;&lt;/<span class="tag">RmtInf</span>&gt;
+  &lt;/<span class="tag">CdtTrfTxInf</span>&gt;
+&lt;/<span class="tag">FIToFICstmrCdtTrf</span>&gt; &lt;/<span class="tag">Document</span>&gt;
+            </div>
+        </div>
+    </main>
+    <div style="max-width: 900px; margin: 0 auto 50px; padding: 0 20px; text-align: center;">
+        <h2 style="color: var(--neon-gold); margin-bottom: 20px;">📺 Live: Sky News Arabia (UAE)</h2>
+        <p style="color: var(--muted); margin-bottom: 20px;">Sky News Arabia не разрешает встраивание. Нажми кнопку ниже, чтобы смотреть прямой эфир на YouTube.</p>
+        <a href="https://www.youtube.com/@skynewsarabia/live" target="_blank" class="btn-gold" style="font-size: 18px; padding: 15px 30px;">Смотреть Sky News Arabia Live на YouTube →</a>
+    </div>
+    <footer><p>© 2026 Ecosystem 123.</p></footer>
+    <script>const toggleBtn = document.getElementById('theme-toggle'); const savedTheme = localStorage.getItem('theme'); if (savedTheme === 'light') { document.body.classList.add('light-theme'); toggleBtn.textContent = '☀️'; } toggleBtn.addEventListener('click', () => { document.body.classList.toggle('light-theme'); toggleBtn.textContent = document.body.classList.contains('light-theme') ? '☀️' : '🌙'; localStorage.setItem('theme', document.body.classList.contains('light-theme') ? 'light' : 'dark'); });</script>
+</body>
+</html>
