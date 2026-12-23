@@ -3,4 +3,4 @@ Allow: /
 Disallow: /counter.js
 Disallow: /style.css
 
-Sitemap: https://ваш-username.github.io/ecosystem-123/sitemap.xml
+Sitemap: https://blockchaingold.github.io/666/sitemap.xml
